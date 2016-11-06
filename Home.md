@@ -23,7 +23,3 @@ Axis starts of with the styling of the basic elements of every website and is ea
 
 ## Expanding 
 To see a full list of all the components...
-
-
-## Project structure
-...
