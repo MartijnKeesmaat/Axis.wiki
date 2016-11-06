@@ -1,5 +1,3 @@
-##Table of content:
-
 **Intro**
 * [What is](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Axis)
 * [Get started](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Get-started)
