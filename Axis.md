@@ -15,10 +15,3 @@ Axis is a way to get quickly started with a well thought out structure for every
 2. run npm install in the root of the project.
 3. run gulp serve in the root of the project.
 
-
-## Base
-Axis starts of with the styling of the basic elements of every website and is easily changed with a bunch of useful variables and mixins.
-
-
-## Expanding 
-To see a full list of all the components...
