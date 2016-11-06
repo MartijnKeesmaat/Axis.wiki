@@ -1,8 +1,10 @@
-### Table of content:
+##Table of content:
+
+**Intro**
 * [What is](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Axis)
 * [Get started](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Get-started)
 
-### Docs
+**Docs**
 * [Base](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Base)
 * [Components](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Components) 
 * [Codeguide](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Codeguide)
