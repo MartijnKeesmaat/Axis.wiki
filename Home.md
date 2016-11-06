@@ -1,8 +1,8 @@
-Links:
-What is Axis
-Get started
+Table of content:
+[What is](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Axis)
+[Get started](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Get-started)
 
 Docs
-base
-expanded
-code guide
+[Base](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Base)
+[Components](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Components) 
+[Codeguide](https://github.com/MartijnKeesmaat/Project-Axis/wiki/Codeguide)
