@@ -4,7 +4,7 @@ Components are extensions for Axis, they range from navigations, image hovers, t
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
-<a name="headers"/>
+
 ## Headers 
 
 
