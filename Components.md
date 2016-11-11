@@ -1,4 +1,8 @@
-Components are not 
+Components are extensions for Axis, they range from navigations, image hovers, to grid systems.
+
+## table of contents
+1. [Fixed cover image](##fixed cover image)  
+
 
 ## Fixed cover image
 ![Fixed cover image](https://drive.google.com/uc?id=0B0s7OorG7axJRVM3VDNiblVKQTg)
