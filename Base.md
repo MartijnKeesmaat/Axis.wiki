@@ -4,7 +4,7 @@ Axis starts of with the basic elements every website uses.
 
 ## Headers
 ![](https://i.gyazo.com/f188808d8cb163ce5f8035bdda064f5f.gif) 
-```css
+```html
 <h1>Header 1</h1>
 <h2>Header 2</h2>
 <h3>Header 3</h3>
@@ -18,7 +18,7 @@ Axis starts of with the basic elements every website uses.
 
 ## Text
 ![](https://i.gyazo.com/c281b0c0b9ff5b0a39964a5ee0f3ec16.gif)
-```css
+```html
 <p class="strong">Lorem ipsum</p>
 <p><a href="#" class="text-link">dolor</a></p>
 <p>Sit amet</p>
@@ -29,7 +29,7 @@ Axis starts of with the basic elements every website uses.
  
 ## Buttons
 ![](https://i.gyazo.com/a3c9745a709b8fe11ccbdd542ecda63f.gif)
-```css
+```html
 <a href="#" class="btn">Button</a>
 <a href="#" class="btn btn--rounded">Rounded</a>
 <a href="#" class="btn btn--ghost">Ghost</a>
@@ -49,9 +49,9 @@ Axis starts of with the basic elements every website uses.
 <br>
 <br>
  
-## Buttons
-![](https://gyazo.com/986a96bdf8e60c4fcff910686128876d)
-```css
+## Form
+![](https://i.gyazo.com/986a96bdf8e60c4fcff910686128876d.gif)
+```html
 <form>
  <label for="first-name">First name</label>
  <input type="text" name="first-name" placeholder="John">
