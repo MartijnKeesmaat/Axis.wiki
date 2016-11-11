@@ -1,7 +1,11 @@
 Components are extensions for Axis, they range from navigations, image hovers, to grid systems.
 
-## table of contents
-1. [Fixed cover image](##fixed cover image)  
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers 
 
 
 ## Fixed cover image
