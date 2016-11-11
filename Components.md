@@ -28,8 +28,8 @@ Components are extensions for Axis, they range from navigations, image hovers, t
 <br>
 
 ## Responsive top navigation
-<img src="https://i.gyazo.com/ef63e29873f27ca0b2dda3c3dcaead72.gif" style="width:25%; float:left;">
-<img src="https://i.gyazo.com/998e6e551235f05b8616946be5d71523.gif" style="width:75%; float:left;">
+<img src="https://i.gyazo.com/ef63e29873f27ca0b2dda3c3dcaead72.gif" style="width: 25%; float: left;">
+<img src="https://i.gyazo.com/998e6e551235f05b8616946be5d71523.gif" style="width: 75%; float: left;">
 
 <a href="https://raw.githubusercontent.com/MartijnKeesmaat/Project-Axis/components/app/assets/css/4.components/_cover-image-fixed.scss" target="_blank">SCSS code</a> / <a href="https://raw.githubusercontent.com/MartijnKeesmaat/Project-Axis/components/app/assets/css/4.components/css/_cover-image-fixed.css" target="_blank">CSS code</a>
 
