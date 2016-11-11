@@ -28,7 +28,7 @@ Axis starts of with the basic elements every website uses.
 <br>
  
 ## Buttons
-![](https://i.gyazo.com/5d748fb7199aded586e21e96906858d0.gif)
+![](https://i.gyazo.com/a3c9745a709b8fe11ccbdd542ecda63f.gif)
 ```css
 <a href="#" class="btn">Button</a>
 <a href="#" class="btn btn--rounded">Rounded</a>
