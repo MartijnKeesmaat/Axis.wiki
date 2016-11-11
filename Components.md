@@ -1,7 +1,7 @@
 To see a full list of all the components...
 
 ## Fixed cover image
-![](https://i.gyazo.com/ffdee93e522a7e323eea6c5408a8b172.gif)
+![Fixed cover image](https://i.gyazo.com/6cb3dd919ac46bc0f4c10ce0fe24cc30.gif)
 download
 [scss code](https://github.com/MartijnKeesmaat/Project-Axis/blob/components/app/assets/css/4.components/_fixed_image.scss) / css code
 ``` html
