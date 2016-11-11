@@ -3,7 +3,7 @@ Axis starts of with the basic elements every website uses.
 <br>
 
 ## Headers
-![](https://i.gyazo.com/ae7554b367f201feaa0aac0c1103ea33.gif) 
+![](https://i.gyazo.com/f188808d8cb163ce5f8035bdda064f5f.gif) 
 ```css
 <h1>Header 1</h1>
 <h2>Header 2</h2>
@@ -44,4 +44,19 @@ Axis starts of with the basic elements every website uses.
 <a href="#" class="btn btn--rounded btn--green">Green Rounded</a>
 <a href="#" class="btn btn--ghost btn--green">Green Ghost</a>
 <a href="#" class="btn btn--ghost btn--green btn--rounded">Green Rounded Ghost</a>
+```
+
+<br>
+<br>
+ 
+## Buttons
+![](https://gyazo.com/986a96bdf8e60c4fcff910686128876d)
+```css
+<form>
+ <label for="first-name">First name</label>
+ <input type="text" name="first-name" placeholder="John">
+ <label for="first-name">Last name</label>
+ <input type="text" name="last-name" placeholder="Doe">
+ <input type="submit" value="Submit">
+</form>
 ```
