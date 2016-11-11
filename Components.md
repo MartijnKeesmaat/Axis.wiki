@@ -6,6 +6,8 @@ To see a full list of all the components...
 <a href="https://github.com/MartijnKeesmaat/Project-Axis/blob/components/app/assets/css/4.components/_fixed_image.scss" target="_blank">SCSS code</a> / 
 css code
 
+<a href="http://example.com/" target="_blank">Hello, world!</a>
+
 ``` html
 <div class="fixed-image">
  <div class="wrapper">
