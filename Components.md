@@ -1,7 +1,7 @@
 Components are extensions for Axis, they range from navigations, image hovers, to grid systems.
 
 ##### Table of Contents  
-[Headers](#Fixed cover image)  
+[Headers](#Fixed-cover-image)  
 [Emphasis](#emphasis)  
 
 ## Fixed cover image
