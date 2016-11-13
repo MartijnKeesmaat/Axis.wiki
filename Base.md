@@ -2,6 +2,12 @@ Axis starts of with the basic elements every website uses.
 
 <br>
 
+## Containers
+.section
+.wrapper
+
+<br>
+
 ## Headers
 ![](https://i.gyazo.com/f188808d8cb163ce5f8035bdda064f5f.gif) 
 ```html
@@ -28,7 +34,7 @@ Axis starts of with the basic elements every website uses.
 <br>
  
 ## Buttons
-![](https://i.gyazo.com/a3c9745a709b8fe11ccbdd542ecda63f.gif)
+![](https://i.gyazo.com/7c33d4d537ae0cc6e0f70ff6f5207ec0.gif)
 ```html
 <a href="#" class="btn">Button</a>
 <a href="#" class="btn btn--rounded">Rounded</a>
