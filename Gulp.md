@@ -1,11 +1,13 @@
 Gulp is a streaming buildtool it automates and enhances your front-end workflow with useful tasks.
 
+<br>
+
 ## Combined tasks
 
-| Task       | Description           | Consists of  |
+| Task | Consists of | Description |
 | ------------- |-------------| ------------|
-| gulp serve  | Creates a local server, compiles your sass and concats your javascript. <br> So you have to only link one file for your SCSS/JS | Browsersync, <br> Gulp Sass <br> Gulp Concat |
-| gulp deploy     | Cleans up your code and prepares it for multiple browsers | CSS Prefixer, <br> CSSO, <br> JS Uglify|
+| gulp serve  | Browsersync, <br> Gulp SASS, <br> Gulp Concat | Creates a local server, compiles your sass and concats your javascript. <br> So you have to only link one file for your SCSS/JS |
+| gulp deploy | CSS Prefixer, <br> CSSO, <br> JS Uglify | Cleans up your code and prepares it for multiple browsers |
 
 <br>
 
