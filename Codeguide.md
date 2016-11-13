@@ -32,14 +32,10 @@ The point of BEM is to tell other developers more about what a piece of markup i
 .site-search--full {} /* Modifier */
 ```
 
-<br>
-
 ```css
 .btn /* Block */
 .btn--primary /* Modifier */
 ```
-
-<br>
 
 ```css
 .nav /* Block */
@@ -70,10 +66,12 @@ body { font-size: 1.4rem; } /* =14px */
 h1   { font-size: 2.4rem; } /* =24px */
 ```
 
+<br>
 
 **But what are the benefits of using rem?**
 The root has font-size of 62.5% and the font-sizes are all relative, what this means is if you want so the text for mobile to be a bit smaller you give the body a media querie which sets the font-size to 60%. This way you don’t have give every element a different font-size on mobile.
 
+<br>
 
 **So what’s the deal with em’s?**
 Em’s are used for the margins and paddings of elements which have a font-size, these are headers, buttons , paragraphs and list-items. A em is not equal to the root element but to the font-size of an element.
@@ -85,25 +83,26 @@ Em’s are used for the margins and paddings of elements which have a font-size,
 }
 ```
 
+<br>
 In this case, 1em on this element, or on its child elements (assuming no other font-size definitions), would be equal to 20px. So if we added a line:
-
 ```css
 .example {
-    font-size: 20px;
-    border-radius: .5em;
+ font-size: 20px;
+ border-radius: .5em;
 }
 ```
 
+<br>
 This border-radius value of .5em computes to 10px (i.e. 20*.5). Similarly:
-
 ```css
 .example {
-    font-size: 20px;
-    border-radius: .5em;
-    padding: 2em;
+ font-size: 20px;
+ border-radius: .5em;
+ padding: 2em;
 }
 ```
 
+<br>
 If you want to know more about rem’s and em’s watch this video from [DevTips](https://www.youtube.com/watch?v=UHf3aQz50jQ).
 
 <br>
@@ -125,6 +124,8 @@ If you want to know more about rem’s and em’s watch this video from [DevTips
 "#" is to search easily on section
 if styles are divided in multiple files use comment on top of every page
 If file exist of multiple sections use 5 enters between them
+
+<br>
 
 The // comment is used for every component
 ```css
