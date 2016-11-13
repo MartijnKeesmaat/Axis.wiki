@@ -1,5 +1,16 @@
-Inleiding Lorem ipsum dolor sit amet, ad per dicat exerci, pri ad tamquam dolorem temporibus. Pro ea petentium erroribus, est paulo scripta denique id.
+<br>
 
+## Table of Contents  
+- [Responsive top navigation](#responsive-top-navigation)
+- [Headers](#fixed-cover-image)
+- [Image hover](#fixed-cover-image)
+
+<br>
+
+### Introduction
+intro 
+
+<br>
 
 ### BEM
 **B**lock, **E**lement, **M**odifier
@@ -12,6 +23,7 @@ The point of BEM is to tell other developers more about what a piece of markup i
 * block__element represents a descendent of .block that helps form .block as a whole.
 * block--modifier represents a different state or version of .block.
 
+<br>
 
 **Examples**
 ```css
@@ -20,18 +32,29 @@ The point of BEM is to tell other developers more about what a piece of markup i
 .site-search--full {} /* Modifier */
 ```
 
+<br>
+
 ```css
 .btn /* Block */
 .btn--primary /* Modifier */
 ```
 
+<br>
+
 ```css
 .nav /* Block */
 .nav__item /* Modifier */
 ```
+
+<br>
 The reason for double rather than single hyphens and underscores is so that your block itself can be hyphen delimited.
+
+<br>
+
 If you want to learn more about BEM there is a really useful article written by .[Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
 
+
+<br>
 
 ### Rem’s / em's
 In Axis font-size are set with rem’s because the are scaleable and therefore it is easier to make a responsive website. There is 1 problem though and that is that it’s hard to tell how small or big a text will get if you will give it certain amount of rem’s. For example how big will a h1 get if you will give it a font size of 4rem?
@@ -83,11 +106,14 @@ This border-radius value of .5em computes to 10px (i.e. 20*.5). Similarly:
 
 If you want to know more about rem’s and em’s watch this video from [DevTips](https://www.youtube.com/watch?v=UHf3aQz50jQ).
 
+<br>
 
 ### Editor
 * 2 tabs of indentation
 * 80 character wide columns;
 
+
+<br>
 
 ### Comments
 ```css
@@ -105,8 +131,13 @@ The // comment is used for every component
 // component
 ```
 
+<br>
 
 ### Returns
 One (1) empty line between closely related rulesets.
 Two (2) empty lines between loosely related rulesets.
 Five (5) empty lines between entirely new sections.
+
+<br>
+<br>
+<br>
