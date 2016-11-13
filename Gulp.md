@@ -1,3 +1,5 @@
+Gulp is a streaming buildtool it automates and enhances your front-end workflow with useful tasks.
+
 ## Combined tasks
 
 | Task       | Description           | Consists of  |
