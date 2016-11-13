@@ -22,8 +22,9 @@ Gulp is a streaming buildtool it automates and enhances your front-end workflow 
 | [gulp csso](https://www.npmjs.com/package/gulp-csso) | minifies the css code of the main.css file into one line | 
 | [gulp uglify](https://www.npmjs.com/package/gulp-uglify) | uglifies the js code of the main.js file into one line | 
 
+<br>
 
-### Useful?
+### Feature?
 image resize
 image minify
 notify
