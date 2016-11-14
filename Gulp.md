@@ -24,7 +24,7 @@ Gulp is a streaming buildtool it automates and enhances your front-end workflow 
 
 <br>
 
-### Feature?
+### Future?
 image resize
 image minify
 notify
