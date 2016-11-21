@@ -9,7 +9,7 @@ Axis starts of with the basic elements every website uses.
 <br>
 
 ## Headers
-![](https://i.gyazo.com/f188808d8cb163ce5f8035bdda064f5f.gif) 
+![](https://drive.google.com/uc?id=0B0s7OorG7axJSFZtVWhmVEpKZUk)
 ```html
 <h1>Header 1</h1>
 <h2>Header 2</h2>
@@ -23,7 +23,7 @@ Axis starts of with the basic elements every website uses.
 <br>
 
 ## Text
-![](https://i.gyazo.com/c281b0c0b9ff5b0a39964a5ee0f3ec16.gif)
+![](https://drive.google.com/uc?id=0B0s7OorG7axJWkk3NGZCcEtXYWs) 
 ```html
 <p class="strong">Lorem ipsum</p>
 <p><a href="#" class="text-link">dolor</a></p>
@@ -34,7 +34,7 @@ Axis starts of with the basic elements every website uses.
 <br>
  
 ## Buttons
-![](https://i.gyazo.com/7c33d4d537ae0cc6e0f70ff6f5207ec0.gif)
+![](https://drive.google.com/uc?id=0B0s7OorG7axJX2RLMG5ndmVlLTg)
 ```html
 <a href="#" class="btn">Button</a>
 <a href="#" class="btn btn--rounded">Rounded</a>
@@ -56,7 +56,8 @@ Axis starts of with the basic elements every website uses.
 <br>
  
 ## Form
-![](https://i.gyazo.com/986a96bdf8e60c4fcff910686128876d.gif)
+![](https://drive.google.com/uc?id=0B0s7OorG7axJX2xwSXMtWUJiSTQ)
+
 ```html
 <form>
  <label for="first-name">First name</label>
