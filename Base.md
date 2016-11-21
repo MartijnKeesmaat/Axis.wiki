@@ -2,9 +2,9 @@ Axis starts of with the basic elements every website uses.
 
 <br>
 
-[comment]: <> (## Containers
+## Containers
 .section
-.wrapper)
+.wrapper
 
 <br>
 
