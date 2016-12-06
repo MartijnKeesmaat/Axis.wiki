@@ -1,9 +1,11 @@
 <br>
 
 ## Table of Contents  
-- [Responsive top navigation](#responsive-top-navigation)
-- [Headers](#fixed-cover-image)
-- [Image hover](#fixed-cover-image)
+- [Introduction](#introduction)
+- [BEM](#ben)
+- [Rem’s / em's](#rem’s / em's)
+- [Comments](#comments)
+
 
 <br>
 
