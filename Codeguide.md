@@ -1,16 +1,9 @@
 <br>
 
 ## Table of Contents  
-- [Introduction](#introduction)
 - [BEM](#ben)
 - [Rem’s / em's](#rem’s / em's)
 - [Comments](#comments)
-
-
-<br>
-
-### Introduction
-intro 
 
 <br>
 
