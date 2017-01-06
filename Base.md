@@ -2,12 +2,6 @@ Axis starts of with the basic elements every website uses.
 
 <br>
 
-## Containers
-.section
-.wrapper
-
-<br>
-
 ## Headers
 ![](https://drive.google.com/uc?id=0B0s7OorG7axJSFZtVWhmVEpKZUk)
 ```html
