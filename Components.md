@@ -2,32 +2,9 @@ Components are extensions for Axis, they range from navigations, image hovers, t
 
 ## Table of Contents  
 - [Responsive top navigation](#responsive-top-navigation)
-- [Headers](#fixed-cover-image)
-- [Image hover](#fixed-cover-image)
   
 
-## Fixed cover image
-![Fixed cover image](https://drive.google.com/uc?id=0B0s7OorG7axJRVM3VDNiblVKQTg)
-
-<a href="https://raw.githubusercontent.com/MartijnKeesmaat/Project-Axis/components/app/assets/css/4.components/_cover-image-fixed.scss" target="_blank">SCSS code</a> / <a href="https://raw.githubusercontent.com/MartijnKeesmaat/Project-Axis/components/app/assets/css/4.components/css/_cover-image-fixed.css" target="_blank">CSS code</a>
-
-
-``` html
-<div class="fixed-image">
- <div class="wrapper">
-  <h1>Cover image</h1>
-  <div class="fixed-image__buttons">
-   <a href="#" class="btn btn--rounded">Click here</a>
-   <a href="#" class="btn btn--rounded btn--ghost btn--white">Or here</a>
-  </div>
- </div>
-</div>
-```
-
-<br>
-<br>
-
-## Responsive top navigation
+## Responsive navigation
 ![Responsive nav](https://drive.google.com/uc?id=0B0s7OorG7axJTmxTNFI4NjRNMGc)
 
 <a href="https://raw.githubusercontent.com/MartijnKeesmaat/Project-Axis/components/app/assets/css/4.components/_cover-image-fixed.scss" target="_blank">SCSS code</a> / <a href="https://raw.githubusercontent.com/MartijnKeesmaat/Project-Axis/components/app/assets/css/4.components/css/_cover-image-fixed.css" target="_blank">CSS code</a>
