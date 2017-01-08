@@ -42,11 +42,15 @@ Every component gets a file, for example header, image hover, media-object.
 <br>
 
 
-
 ### Scripts
 The javascript file are compressed and combined into a single file. 
 <br>
 This is done by alfabetical order, so if a file needs priority you can give it a number.
 
+
+<br>
+---
+<br>
+
 ### Assets
-This is folder with the media, so all the images, icons and videos go here.
+This is the media folder, so all the images, icons and videos go here.
