@@ -1,1 +1,52 @@
-...
+##App 
+In the root of the app folder are the html files located as well the favicon.
+<br>
+Furthermore there are three subfolders: styles, scripts and assets.
+
+
+<br>
+
+### Styles
+In this folder are all the css files, these are organized in a SMACSS inspired structure.
+<br>
+Every folder has it's own index file and those are imported by the main.scss file. 
+<br>
+So if you create an new .scss/.css file it needs to be linked in the relevant index file.
+
+<br>
+
+#### 1. Utilities
+This folder is for all the external files like normalize and animate css.
+
+<br>
+
+#### 2. Settings
+Here are the variables and mixins located. There are a lot of useful variables in these files. 
+<br>
+Color, fonts, shadows and transitions for example. 
+<br>
+There are mixins to write media queries faster and easier.
+
+<br>
+
+#### 3. Core
+This is where all the basic elements are styled these are text, buttons, forms and containers.
+
+<br>
+
+#### 4. Components 
+Every component gets a file, for example header, image hover, media-object.
+
+<br>
+---
+<br>
+
+
+
+### Scripts
+The javascript file are compressed and combined into a single file. 
+<br>
+This is done by alfabetical order, so if a file needs priority you can give it a number.
+
+### Assets
+This is folder with the media, so all the images, icons and videos go here.
