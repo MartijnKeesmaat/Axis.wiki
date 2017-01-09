@@ -1,7 +1,7 @@
 Components are extensions for Axis, they range from navigations, image hovers, to grid systems.
 
 ## Table of Contents  
-- [Responsiv navigation](#responsive-top-navigation)
+- [Responsive navigation](#responsive-top-navigation)
   
 
 ## Responsive navigation
