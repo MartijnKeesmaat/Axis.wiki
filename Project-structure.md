@@ -1,3 +1,31 @@
+```html
+/**
+ * CONTENTS
+ *
+ * 1. Utilities
+ * _index-util.scss
+ * _load-fonts.scss
+ * normalize.css
+ *
+ * 2. Settings
+ * Index settings.......Indexes the setting files
+ * Variables............Global variables.
+ * Mixins...............Useful mixins.
+ *
+ * 3. Core
+ * index-core...........Indexes the core files
+ * Globals..............A level playing field.
+ * Typography...........A level playing field.
+ * Form.................A level playing field.
+ * Buttons..............A level playing field.
+ * Helpers..............A level playing field.
+ *
+ * 4. Components
+ * Index Components.....Indexes the components files
+ * Headings.............H1–H6 styles.
+ */
+```
+
 ##App 
 In the root of the app folder are the html files located as well the favicon.
 <br>
