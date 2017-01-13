@@ -1,30 +1,67 @@
-```html
+```
 /**
- * CONTENTS
+ * STYLES CONTENTS
+ *
+ *-- Main.scss............Main index file
+ *-- Main.css.............Main css file
+ *
  *
  * 1. Utilities
- * _index-util.scss
- * _load-fonts.scss
- * normalize.css
+ *-- Index Utilities......Indexes the Utility files.
+ *-- Load fonts...........Loads external fonts
+ *-- Normalize........Reset
  *
  * 2. Settings
- * Index settings.......Indexes the setting files
- * Variables............Global variables.
- * Mixins...............Useful mixins.
+ *-- Index settings.......Indexes the setting files.
+ *-- Variables............Global variables.
+ *-- Mixins...............Useful mixins.
  *
  * 3. Core
- * index-core...........Indexes the core files
- * Globals..............A level playing field.
- * Typography...........A level playing field.
- * Form.................A level playing field.
- * Buttons..............A level playing field.
- * Helpers..............A level playing field.
+ *-- index-core...........Indexes the core files.
+ *-- Globals..............Global styling.
+ *-- Typography...........Headings, body, links, lists.
+ *-- Form.................Form styling.
+ *-- Buttons..............Button styling
+ *-- Helpers..............Helper classes.
  *
  * 4. Components
- * Index Components.....Indexes the components files
- * Headings.............H1–H6 styles.
- */
+ *-- Index Components.....Indexes the components files
+ **/
 ```
+
+<br>
+
+```
+/**
+ * SCRIPTS CONTENTS
+ *
+ * Dist
+ *-- Main................Combined scripts 
+ *
+ * jQuery...............Latest jQuery file
+ *
+ **/
+```
+
+<br>
+
+```
+/**
+ * ASSETS CONTENTS
+ *
+ * Fonts
+ *-- Brandon Grotesque....Default font
+ *
+ * Images
+ *
+ * Svg
+ *-- Logo
+ *
+ * Videos
+ *
+ **/
+```
+
 
 ##App 
 In the root of the app folder are the html files located as well the favicon.
