@@ -33,5 +33,7 @@ The reason for double rather than single hyphens and underscores is so that your
 
 <br>
 
-If you want to learn more about BEM there is a really useful article written by .[Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
+If you want to learn more about BEM there is a really useful article written by.
+<br>
+[Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
 
