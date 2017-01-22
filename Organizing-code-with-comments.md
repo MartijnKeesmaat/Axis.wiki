@@ -1,19 +1,35 @@
-### Comments
+<br>
+
+## Section comment
+For every section I use a title comment to quickly see what the section is about. <br>
+Between every section use (5) breaks.
+
 ```css
 /*------------------------------------*\
   #A-SECTION
 \*------------------------------------*/
 ```
 
-"#" is to search easily on section
-If styles are divided in multiple files use comment on top of every page.
-If a file exist of multiple sections use 5 enters between them
-
 <br>
 
-The // comment is used for every component
+## Component comment
+This comment is used to document the smaller sections.
+
+``` css
+// Description
+```
+
+Here is an example from the header component used in Axis. <br>
+Variables is the section and Measurements is the smaller title.
+
 ```css
-// component name
+/*------------------------------------*\
+  #VARIABLES
+\*------------------------------------*/
+
+// Measurements
+$st-header-height         : 70px;
+$st-sub-header-height     : 40px;
 ```
 
 <br>
@@ -48,11 +64,12 @@ Here is an example from the header component used in Axis.
  */
 ```
 
+<br>
 
 ### Returns
-Use One (1) empty line between closely related rulesets.
-Use Two (2) empty lines between loosely related rulesets.
-Use Five (5) empty lines between entirely new sections.
+Use One (1) empty line between closely related rulesets. <br>
+Use Two (2) empty lines between loosely related rulesets. <br>
+Use Five (5) empty lines between entirely new sections. <br>
 
 <br>
 <br>
