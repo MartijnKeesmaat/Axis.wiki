@@ -18,6 +18,37 @@ The // comment is used for every component
 
 <br>
 
+
+## High-level
+
+For large comments that document entire sections or components, <br>
+it's useful to use a DocBlock-esque multi-line comment.
+
+Here is an example from the header component used in Axis.
+
+```
+/**
+ * This file contains the standard header.
+ * With various variations, these are prefixed with "st-header--":
+ *
+ * 1) Dark
+ * 2) Fixed
+ * 2) No background
+ * 2) Scroll
+ * 2) Fixed
+ *
+ * This file also contains the content of the header:
+ *
+ * 1) Nav item
+ * 2) Logo
+ * 3) Dropdown
+ * 4) Sub header
+ * 5) Big nav
+ *
+ */
+```
+
+
 ### Returns
 Use One (1) empty line between closely related rulesets.
 Use Two (2) empty lines between loosely related rulesets.
