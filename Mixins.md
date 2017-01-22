@@ -33,3 +33,5 @@ Just give the element a ```width``` and call the mixin.
   width: 350px;
 }
 ```
+
+<br>
