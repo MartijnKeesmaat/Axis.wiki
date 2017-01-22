@@ -1,7 +1,5 @@
 #--WORK IN PROGRESS--
 
-Gulp is a streaming buildtool it automates and enhances your front-end workflow with useful tasks.
-
 <br>
 
 ## Combined tasks
@@ -9,7 +7,7 @@ Gulp is a streaming buildtool it automates and enhances your front-end workflow 
 | Task | Consists of | Description |
 | ------------- |-------------| ------------|
 | gulp serve  | Browsersync, <br> Gulp SASS, <br> Gulp Concat | Creates a local server, compiles your sass and concats your javascript. <br> So you have to only link one file for your SCSS/JS |
-| gulp deploy | CSS Prefixer, <br> CSSO, <br> JS Uglify | Cleans up your code and prepares it for multiple browsers |
+| gulp watch | Gulp SASS, <br> Gulp Concat | Does the same as serve but without browsersync |
 
 <br>
 
@@ -25,8 +23,3 @@ Gulp is a streaming buildtool it automates and enhances your front-end workflow 
 | [gulp uglify](https://www.npmjs.com/package/gulp-uglify) | uglifies the js code of the main.js file into one line | 
 
 <br>
-
-### Future?
-image resize
-image minify
-notify
