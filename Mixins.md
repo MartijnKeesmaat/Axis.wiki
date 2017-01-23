@@ -25,7 +25,8 @@
 
 ## Aspect ratio
 This is a mixin for giving a element a certain ratio.
-Just give the element a ```width``` and call the mixin.
+Just give the element a ```width```, call the mixin and give a ratio in the parameters.
+For example 4 by 3;
 
 ```css
 .element{
