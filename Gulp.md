@@ -1,6 +1,5 @@
-#--WORK IN PROGRESS--
 
-<br>
+
 
 ## Combined tasks
 
